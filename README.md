@@ -1,33 +1,31 @@
-<img src="./assets/header-alpenglow-photoreal-v1.png" width="100%" alt="Aryan Arora. Intelligence, engineered. A snow-covered summit at first light." />
+<img src="./assets/alpine-first-light.svg" width="100%" alt="Aryan Arora. Intelligence, engineered. First light on a snow-covered summit." />
 
-## Behind the code
+# Applied AI & software engineering
 
-I’m Aryan, a software developer pursuing **artificial intelligence and machine learning**. I like building tools that make complex systems easier to understand, whether that means watching an agent learn to land or seeing how much of a prompt a model actually needs.
+I’m Aryan, a software developer pursuing **artificial intelligence and machine learning**. I build tools that make model behavior visible, from a dashboard that shows an agent learning to land to a benchmark that measures what happens when you shorten a prompt.
 
-I’ve worked on Hostiggo’s customer-facing platform. My own projects let me dig into the questions behind the interface. I want to understand what I’m measuring, what the results tell me, and how to make them useful to someone else.
+[LinkedIn](https://in.linkedin.com/in/aryan-arora-a9281a319) · [Repositories](https://github.com/Aryan-Arora?tab=repositories)
 
 ## Selected work
 
-### Reinforcement Learning Dashboard
+### [PromptToken](https://github.com/Aryan-Arora/prompttoken)
 
-*Model training and evaluation*
+I built a prompt analyzer and compression tool, then benchmarked how much answer quality each compression method preserved. In this experiment, selecting sentences relevant to the question preserved more baseline F1 than pruning words by language-model surprisal at a similar token budget.
 
-I built a 2D lander and trained PPO, DQN, and A2C on the same environment and reward function. The dashboard shows the agent’s landing attempts and plots rewards episode by episode, so you can watch how each approach learns.
+<img src="./assets/prompttoken-benchmark.svg" width="100%" alt="Question-aware compression cut input tokens by 30.8% and retained 91.2–92.7% of baseline F1 across two models on 200 SQuAD v1.1 validation examples." />
 
-### PromptToken
+### [Reinforcement Learning Dashboard](https://github.com/Aryan-Arora/rl-agent-dashboard)
 
-*Language model tooling*
+I built a custom 2D lander and trained **PPO, DQN, and A2C** with the same environment and reward function. The dashboard pairs live landing attempts with episode rewards so viewers can compare how the three algorithms learn.
 
-I built a tool that shows where a prompt’s tokens go, proposes shorter versions, and compares the edits side by side. I also added a benchmark to check whether token savings come at the cost of answer quality.
+### [ResumeMatch](https://github.com/Aryan-Arora/resumematch)
 
-### ResumeMatch
+I built a résumé screening tool that uses **local embeddings and explicit skill matching**. Each shortlist entry shows relevant skills and gaps alongside its score.
 
-*Semantic search*
+### [Hostiggo](https://github.com/Hostiggo-Codebase/hostiggo-full-website)
 
-I built a screening tool that compares résumés with a job description using local embeddings and skill matching. The shortlist shows relevant skills and gaps alongside each score.
+I contributed to the customer-facing homestay platform, including **typo-tolerant search, nearby stays, and suggestions limited to live listings**.
 
 ---
 
-I’m interested in collaborating on applied ML, model evaluation, and tools that make AI systems easier to inspect.
-
-[Connect on LinkedIn](https://in.linkedin.com/in/aryan-arora-a9281a319)
+If you’re hiring for applied AI, machine learning, or software engineering, [let’s talk on LinkedIn](https://in.linkedin.com/in/aryan-arora-a9281a319).
