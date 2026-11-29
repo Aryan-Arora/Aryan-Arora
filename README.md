@@ -4,14 +4,6 @@
 
 <br/>
 
-<a href="https://aryan-arora.github.io/"><img src="https://img.shields.io/badge/ENTER_MY_INTERACTIVE_3D_PORTFOLIO-D98299?style=for-the-badge&logo=three.js&logoColor=white" alt="Enter Aryan Arora's interactive 3D portfolio" /></a>
-
-### [Launch the WebGL fly-through →](https://aryan-arora.github.io/)
-
-*Drag the 3D world · click objects to add momentum · scroll to fly through the experience*
-
-<br/>
-
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2400&pause=650&color=D98299&center=true&vCenter=true&repeat=true&width=850&height=60&lines=Engineering+products+that+think.;Exploring+the+frontier+of+AI+%26+Machine+Learning.;From+complex+systems+to+elegant+experiences.;Learn+deeply.+Build+boldly.+Keep+climbing.)](https://git.io/typing-svg)
 
 <p>
