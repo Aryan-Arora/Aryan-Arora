@@ -14,45 +14,11 @@
 
 </div>
 
-## The professional behind the code
+<img src="./assets/about-design-system.svg" width="100%" alt="Aryan Arora's professional perspective: think in systems, design for humans, and build through iteration" />
 
-<table>
-<tr>
-<td width="58%" valign="top">
-
-### I build at the intersection of intelligence, engineering, and design.
-
-I’m **Aryan Arora**—a product-minded developer focused on creating systems that are technically strong, visually considered, and genuinely useful. I work across modern web experiences, backend infrastructure, search, automation, and AI-powered products.
-
-My defining direction is **Machine Learning and Artificial Intelligence**. I am deliberately building the mathematical intuition, experimental discipline, and engineering depth required to create dependable intelligent systems—not merely wrapping models, but understanding how they learn, how they fail, and how to turn them into responsible products.
+I’m a product-minded developer working across **artificial intelligence, machine learning, full-stack systems, and experience design**. I care about the entire journey—from understanding the problem and engineering the system to shaping an experience that people can use with confidence.
 
 > **My standard:** make the complex feel clear, make the useful feel beautiful, and make every release better than the last.
-
-</td>
-<td width="42%" valign="top">
-
-```yaml
-identity: Aryan Arora
-craft:
-  - AI & Machine Learning
-  - Product Engineering
-  - Full-Stack Systems
-  - Experience Design
-
-currently:
-  studying: ML fundamentals
-  building: intelligent products
-  refining: engineering judgment
-
-principles:
-  - curiosity over comfort
-  - systems over shortcuts
-  - impact over noise
-```
-
-</td>
-</tr>
-</table>
 
 ## AI/ML trajectory
 
