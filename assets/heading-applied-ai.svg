@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="650" height="54" viewBox="0 0 650 54">
+  <title>Applied AI &amp; software engineering</title>
+  <style>
+    .title { fill: #172439; }
+    .accent { stroke: #a94f69; }
+    @media (prefers-color-scheme: dark) {
+      .title { fill: #f4f0ee; }
+      .accent { stroke: #f0abbc; }
+    }
+  </style>
+  <path class="accent" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M2 32 12 22l7 7 10-10"/>
+  <text class="title" x="44" y="40" font-family="Georgia, 'Times New Roman', serif" font-size="38" letter-spacing="-.7">Applied AI &amp; software engineering</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="272" height="44" viewBox="0 0 272 44">
+  <title>Selected work</title>
+  <style>
+    .title { fill: #172439; }
+    .accent { stroke: #a94f69; }
+    @media (prefers-color-scheme: dark) {
+      .title { fill: #f4f0ee; }
+      .accent { stroke: #f0abbc; }
+    }
+  </style>
+  <path class="accent" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M2 26 10 18l6 6 8-8"/>
+  <text class="title" x="37" y="33" font-family="Georgia, 'Times New Roman', serif" font-size="32" letter-spacing="-.35">Selected work</text>
+</svg>
