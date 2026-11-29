@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="136" height="36" viewBox="0 0 136 36">
+  <title>Hostiggo</title>
+  <style>
+    .name { fill: #172439; }
+    .arrow { stroke: #a94f69; }
+    @media (prefers-color-scheme: dark) {
+      .name { fill: #f4f0ee; }
+      .arrow { stroke: #f0abbc; }
+    }
+  </style>
+  <text class="name" x="0" y="27" font-family="Georgia, 'Times New Roman', serif" font-size="26">Hostiggo</text>
+  <path class="arrow" d="M2 12 12 2M5 2h7v7" transform="translate(114 11)" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
