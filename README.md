@@ -1,152 +1,33 @@
-<div align="center">
+<img src="./assets/header-alpenglow-photoreal-v1.png" width="100%" alt="Aryan Arora. Intelligence, engineered. A snow-covered summit at first light." />
 
-<img src="./assets/header-alpenglow-photoreal-v1.png" width="100%" alt="Aryan Arora — Intelligence, engineered, against an alpine sunrise" />
+## Behind the code
 
-<br/>
+I’m Aryan, a software developer pursuing **artificial intelligence and machine learning**. I like building tools that make complex systems easier to understand, whether that means watching an agent learn to land or seeing how much of a prompt a model actually needs.
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2400&pause=650&color=D98299&center=true&vCenter=true&repeat=true&width=850&height=60&lines=Engineering+products+that+think.;Exploring+the+frontier+of+AI+%26+Machine+Learning.;From+complex+systems+to+elegant+experiences.;Learn+deeply.+Build+boldly.+Keep+climbing.)](https://git.io/typing-svg)
+I’ve worked on Hostiggo’s customer-facing platform. My own projects let me dig into the questions behind the interface. I want to understand what I’m measuring, what the results tell me, and how to make them useful to someone else.
 
-<p>
-  <a href="https://github.com/Aryan-Arora?tab=followers"><img src="https://img.shields.io/github/followers/Aryan-Arora?style=for-the-badge&logo=github&logoColor=white&label=Community&labelColor=081321&color=D98299" alt="GitHub followers" /></a>
-  <img src="https://komarev.com/ghpvc/?username=Aryan-Arora&style=for-the-badge&label=PROFILE+REACH&color=79818B&labelColor=081321" alt="Profile views" />
-  <a href="mailto:aryanarora230506@gmail.com"><img src="https://img.shields.io/badge/LET'S_CONNECT-081321?style=for-the-badge&logo=minutemailer&logoColor=F6A9B8" alt="Email Aryan" /></a>
-</p>
+## Selected work
 
-</div>
+### Reinforcement Learning Dashboard
 
-<img src="./assets/about-design-system.svg" width="100%" alt="Aryan Arora's professional perspective: think in systems, design for humans, and build through iteration" />
+*Model training and evaluation*
 
-I’m a product-minded developer working across **artificial intelligence, machine learning, full-stack systems, and experience design**. I care about the entire journey—from understanding the problem and engineering the system to shaping an experience that people can use with confidence.
+I built a 2D lander and trained PPO, DQN, and A2C on the same environment and reward function. The dashboard shows the agent’s landing attempts and plots rewards episode by episode, so you can watch how each approach learns.
 
-> **My standard:** make the complex feel clear, make the useful feel beautiful, and make every release better than the last.
+### PromptToken
 
-## AI/ML trajectory
+*Language model tooling*
 
-<div align="center">
+I built a tool that shows where a prompt’s tokens go, proposes shorter versions, and compares the edits side by side. I also added a benchmark to check whether token savings come at the cost of answer quality.
 
-```mermaid
-flowchart LR
-    A[Mathematical Foundations] --> B[Machine Learning]
-    B --> C[Deep Learning]
-    C --> D[Generative AI & NLP]
-    D --> E[Intelligent Products]
-    E --> F[Real-World Impact]
+### ResumeMatch
 
-    style A fill:#081321,stroke:#79818B,color:#E7EBEE
-    style B fill:#101E31,stroke:#A5ADB5,color:#E7EBEE
-    style C fill:#17263A,stroke:#D98299,color:#F6E7EA
-    style D fill:#17263A,stroke:#F6A9B8,color:#F6E7EA
-    style E fill:#101E31,stroke:#D98299,color:#F6E7EA
-    style F fill:#081321,stroke:#F6A9B8,color:#FFFFFF
-```
+*Semantic search*
 
-</div>
+I built a screening tool that compares résumés with a job description using local embeddings and skill matching. The shortlist shows relevant skills and gaps alongside each score.
 
-My learning is organized as a professional engineering journey:
+---
 
-- **Foundations** — Python, statistics, probability, linear algebra, data structures, and algorithmic thinking
-- **Classical ML** — preprocessing, feature engineering, supervised and unsupervised learning, validation, and explainability
-- **Deep learning** — neural networks, optimization, PyTorch/TensorFlow workflows, and disciplined experimentation
-- **Applied intelligence** — NLP, generative AI, retrieval, automation, evaluation, and human-centered AI experiences
-- **Production thinking** — APIs, scalable services, observability, reliability, responsible deployment, and measurable outcomes
+I’m interested in collaborating on applied ML, model evaluation, and tools that make AI systems easier to inspect.
 
-## Engineering arsenal
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,opencv&theme=dark" alt="AI and machine learning tools" /><br/>
-<img src="https://skillicons.dev/icons?i=ts,js,go,react,nextjs,nodejs,express,fastapi&theme=dark" alt="Languages and web engineering" /><br/>
-<img src="https://skillicons.dev/icons?i=postgres,docker,git,github,figma,vscode&theme=dark" alt="Data, infrastructure, and design tools" />
-
-<br/>
-
-`INTELLIGENT SYSTEMS` · `PRODUCT THINKING` · `SCALABLE BACKENDS` · `POLISHED INTERFACES`
-
-</div>
-
-## Selected systems
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### ✦ [AI Lister](https://github.com/Hostiggo-Codebase/AI-lister)
-
-An AI-oriented Python product within the Hostiggo ecosystem. It represents the bridge between my product-engineering background and my growing work in intelligent automation.
-
-![Python](https://img.shields.io/badge/Python-081321?style=flat-square&logo=python&logoColor=F6A9B8)
-![AI](https://img.shields.io/badge/Applied_AI-081321?style=flat-square&logo=openai&logoColor=D98299)
-![Automation](https://img.shields.io/badge/Automation-081321?style=flat-square&logo=probot&logoColor=A5ADB5)
-
-</td>
-<td width="50%" valign="top">
-
-### ⌕ [Search Service Backend](https://github.com/Hostiggo-Codebase/search-service-backend)
-
-A standalone Go search service using PostgreSQL full-text search with `tsvector` and `tsquery`—built around speed, relevance, and focused service architecture.
-
-![Go](https://img.shields.io/badge/Go-081321?style=flat-square&logo=go&logoColor=F6A9B8)
-![Postgres](https://img.shields.io/badge/PostgreSQL-081321?style=flat-square&logo=postgresql&logoColor=D98299)
-![Search](https://img.shields.io/badge/Search-081321?style=flat-square&logo=algolia&logoColor=A5ADB5)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### ◈ [Hostiggo Platform](https://github.com/Hostiggo-Codebase/hostiggo-full-website)
-
-A complete TypeScript web product for Hostiggo. The work reflects end-to-end product thinking: translating platform capabilities into a coherent, customer-facing experience.
-
-![TypeScript](https://img.shields.io/badge/TypeScript-081321?style=flat-square&logo=typescript&logoColor=F6A9B8)
-![Product](https://img.shields.io/badge/Product_Engineering-081321?style=flat-square&logo=vercel&logoColor=D98299)
-
-</td>
-<td width="50%" valign="top">
-
-### ◇ [Operations Portal](https://github.com/Hostiggo-Codebase/Hostiggo_admin_portal)
-
-A TypeScript administration experience supporting the operational side of the platform—where clear information architecture and reliable tooling matter most.
-
-![TypeScript](https://img.shields.io/badge/TypeScript-081321?style=flat-square&logo=typescript&logoColor=F6A9B8)
-![UX](https://img.shields.io/badge/Admin_UX-081321?style=flat-square&logo=figma&logoColor=D98299)
-
-</td>
-</tr>
-</table>
-
-## Engineering signal
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Aryan-Arora&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&bg_color=081321&title_color=F6A9B8&icon_color=D98299&text_color=CBD2D8&ring_color=D98299&rank_icon=github" alt="Aryan's GitHub stats" />
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com?user=Aryan-Arora&hide_border=true&background=081321&stroke=38475A&ring=D98299&fire=F6A9B8&currStreakLabel=F6A9B8&sideLabels=CBD2D8&currStreakNum=F7F8F9&sideNums=F7F8F9&dates=79818B" alt="Aryan's contribution streak" />
-
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=Aryan-Arora&bg_color=081321&color=CBD2D8&line=D98299&point=F6A9B8&area=true&area_color=38475A&hide_border=true&custom_title=Contribution%20Ascent" alt="Contribution graph" />
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Aryan-Arora&theme=github_dark" width="98%" alt="GitHub profile summary" />
-
-</div>
-
-## Operating principles
-
-| 01 — Think in systems | 02 — Design for humans | 03 — Prove with evidence | 04 — Keep evolving |
-|:---|:---|:---|:---|
-| Understand the whole, not just the ticket. | Great engineering should feel effortless to use. | Test assumptions, measure outcomes, improve deliberately. | Treat every project as a chance to sharpen the craft. |
-
-## Let’s create something exceptional
-
-I’m especially interested in collaborating on **applied AI**, **machine-learning experiments**, **intelligent search**, **automation**, and **ambitious full-stack products**. If the problem is meaningful and the learning curve is steep, I’m interested.
-
-<div align="center">
-
-<a href="mailto:aryanarora230506@gmail.com"><img src="https://img.shields.io/badge/START_A_CONVERSATION-D98299?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Aryan" /></a>
-<a href="https://github.com/Aryan-Arora?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE_MY_WORK-38475A?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories" /></a>
-
-<br/><br/>
-
-### `Building today · Learning always · Engineering intelligence with impact`
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:081321,48:38475A,100:D98299&section=footer&animation=twinkling" width="100%" alt="Alpenglow footer" />
-
-</div>
+[Connect on LinkedIn](https://in.linkedin.com/in/aryan-arora-a9281a319)
